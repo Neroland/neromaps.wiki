@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neromaps/performance/>
+
 # Performance
 
 NeroMaps is built to stay out of your frame time and your server's tick. Every budget below is checked by the test

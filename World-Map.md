@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neromaps/world-map/>
+
 # World Map
 
 Press **M** to open the full-screen world map. It shows everything you may see on the current server and world, in

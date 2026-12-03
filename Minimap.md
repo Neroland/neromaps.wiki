@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neromaps/minimap/>
+
 # Minimap
 
 The minimap is on by default. It is drawn from the chunks your game has already loaded, so it works on any

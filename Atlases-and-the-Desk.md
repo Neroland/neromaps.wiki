@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neromaps/atlases-and-the-desk/>
+
 # Atlases and the Cartography Desk
 
 An atlas is your explored map as an item you can carry, copy and give away. The Cartography Desk is where you copy,

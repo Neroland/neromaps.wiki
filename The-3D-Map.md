@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neromaps/the-3d-map/>
+
 # The 3D Map (NeroLink app)
 
 With the NeroLink bridge mod on the server and the NeroLink companion app paired to your account, the app gains a

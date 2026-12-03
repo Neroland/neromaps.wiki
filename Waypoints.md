@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neromaps/waypoints/>
+
 # Waypoints
 
 Waypoints are named markers you place on your map. On a server with NeroMaps they are stored on the server, so they

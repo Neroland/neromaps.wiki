@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neromaps/adding-a-layer/>
+
 # Adding a Layer
 
 Any mod can put its things on NeroMaps' minimap, world map and companion-app map **by depending only on Neroland

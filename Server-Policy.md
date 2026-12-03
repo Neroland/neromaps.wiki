@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neromaps/server-policy/>
+
 # Server Policy
 
 Operators set the map policy in `config/neromaps.properties`. It is sent to every player when they join and after

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neromaps/sharing-and-privacy/>
+
 # Sharing and Privacy
 
 The full text of what is stored is in the mod's `PRIVACY.md`.

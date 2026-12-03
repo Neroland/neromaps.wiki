@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neromaps/wall-maps-and-signposts/>
+
 # Wall Maps, Map Tables, Signposts and Trail Markers
 
 Four blocks that put the map into the world. None of them stores an owner, a player name or a player position.

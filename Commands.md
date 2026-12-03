@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neromaps/commands/>
+
 # Commands
 
 All commands are under `/neromaps` on a server with NeroMaps. Player commands act on your own data only.

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neromaps/>
+
 # NeroMaps
 
 NeroMaps is the minimap and world map of the Neroland mod family: a fast minimap that is on from the first minute, a

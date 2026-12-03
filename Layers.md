@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neromaps/layers/>
+
 # Layers
 
 Other Nero mods put their things on the map through Neroland Core's map API. NeroMaps asks each mod, **as you**, what

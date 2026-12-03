@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neromaps/customising/>
+
 # Customising
 
 Open **NeroMaps settings** with its key (unbound by default; set it in Controls) or the **Settings** button on the
